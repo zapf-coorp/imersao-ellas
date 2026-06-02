@@ -1,0 +1,39 @@
+.evento.section {
+  background-color: var(--clr-bg-offwhite);
+}
+
+.evento__container {
+  text-align: center;
+}
+
+.evento__pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: var(--margin-m);
+}
+
+.evento__price-original {
+  font-size: var(--fs-base);
+  color: var(--clr-text-light);
+
+  s {
+    text-decoration: line-through;
+  }
+}
+
+.evento__price-label {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-light);
+  margin-top: 0.125rem;
+}
+
+.evento__price-main {
+  font-family: var(--ff-display);
+  font-size: clamp(2.75rem, 7vw, 4.5rem);
+  font-weight: 500;
+  color: var(--clr-gold);
+  line-height: 1.1;
+  margin-block: 0.75rem 1.75rem;
+}

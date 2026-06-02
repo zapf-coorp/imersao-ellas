@@ -1,0 +1,22 @@
+{
+  "name": "imersao-ellas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing page Imersao ELLAS",
+  "scripts": {
+    "build:css": "sass assets/scss/main.scss assets/css/style.css --style=expanded --no-source-map",
+    "watch:css": "sass --watch assets/scss/main.scss assets/css/style.css --style=expanded --no-source-map",
+    "serve": "http-server . -p 3000 -o --cors -c-1",
+    "dev": "concurrently \"npm run watch:css\" \"npm run serve\"",
+    "build": "node build.js",
+    "preview": "http-server dist -p 4000 -o --cors -c-1"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.0",
+    "cpy-cli": "^7.0.0",
+    "esbuild": "^0.28.0",
+    "http-server": "^14.1.1",
+    "sass": "^1.89.2"
+  }
+}

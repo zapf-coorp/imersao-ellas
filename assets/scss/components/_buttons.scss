@@ -1,0 +1,30 @@
+.btn {
+  display: inline-block;
+  padding: 0.875rem 2rem;
+  border-radius: var(--radius);
+  font-family: var(--ff-body);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 4px solid transparent;
+  transition: background-color var(--transition), border var(--transition), transform var(--transition);
+}
+
+.btn--primary {
+  background-color: var(--clr-gold);
+  color: var(--clr-bg-white);
+}
+
+.btn--primary:hover,
+.btn--primary:focus-visible {
+  border: 4px solid var(--clr-gold-light);
+  transform: scale(0.99);
+  outline: none;
+}
+
+.btn--large {
+  padding: 1rem 3rem;
+  font-size: var(--fs-base);
+}

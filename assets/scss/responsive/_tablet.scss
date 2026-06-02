@@ -1,0 +1,79 @@
+@media (min-width: 810px) and (max-width: 1199px) {
+  :root {
+    --section-gap: 4rem;
+  }
+
+  .container {
+    width: var(--container-w-tablet);
+    min-width: var(--container-w-tablet);
+    max-width: var(--container-w-tablet);
+  }
+
+  // ── Grid: colapsar colunas para largura total ─────────────
+  .col-2,
+  .col-3,
+  .col-4 {
+    flex: 0 0 100%;
+  }
+
+  // ── Hero ─────────────────────────────────────────────────
+  .hero__container {
+    --row-gap: 3rem;
+    text-align: center;
+    padding-block: 3.5rem;
+  }
+
+  .hero__content {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .hero__media {
+    flex: 0 0 100%;
+  }
+
+  // ── Sobre nós ────────────────────────────────────────────
+  .sobre-nos__video {
+    flex: 0 0 100%;
+    order: -1;
+
+    .phone-mockup {
+      max-width: 200px;
+      width: 200px;
+      padding-top: calc(200px * 1.7778);
+    }
+  }
+
+  // ── Footer ───────────────────────────────────────────────
+  .footer__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--margin-s) var(--margin-m);
+  }
+
+  // ── Tabs ─────────────────────────────────────────────────
+  .tabs__nav {
+    flex-direction: column;
+    border-radius: 10px;
+    gap: 3px;
+  }
+
+  .tabs__tab {
+    justify-content: flex-start;
+    border-radius: 7px;
+  }
+
+  .tabs__panel-inner {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .tabs__panel-img {
+    flex: 0 0 auto;
+    height: 260px;
+  }
+
+  .imersao__tabs-wrapper {
+    margin-top: var(--margin-l);
+  }
+}

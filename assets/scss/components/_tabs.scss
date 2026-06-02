@@ -1,0 +1,144 @@
+// ============================================================
+// TABS COMPONENT — imersão jornada tabs
+// Estrutura esperada:
+//   .tabs
+//     .tabs__nav[role=tablist]
+//       button.tabs__tab[role=tab][aria-selected][aria-controls]
+//     .tabs__panels
+//       .tabs__panel[role=tabpanel][aria-labelledby][aria-hidden]
+//         .tabs__panel-inner
+//           .tabs__panel-img > img
+//           .tabs__panel-card > h3 + ul.tabs__list + a.tabs__panel-cta
+// ============================================================
+
+.imersao__tabs-wrapper {
+  margin-top: 3.5rem;
+}
+
+// ── Nav bar ──────────────────────────────────────────────────
+.tabs__nav {
+  display: flex;
+  gap: 4px;
+  background: var(--clr-bg);
+  border-radius: 14px;
+  padding: 6px;
+  margin-bottom: 1.5rem;
+}
+
+.tabs__tab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--clr-text-light);
+  font-family: var(--ff-body);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), box-shadow var(--transition);
+  white-space: nowrap;
+
+  svg {
+    flex-shrink: 0;
+  }
+
+  &:hover:not([aria-selected='true']) {
+    color: var(--clr-text);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--clr-gold);
+    outline-offset: -2px;
+    border-radius: 10px;
+  }
+
+  &[aria-selected='true'] {
+    background: var(--clr-bg-white);
+    color: var(--clr-gold);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+}
+
+// ── Panels ───────────────────────────────────────────────────
+.tabs__panel {
+  display: none;
+
+  &[aria-hidden='false'] {
+    display: block;
+  }
+}
+
+// ── Panel inner: imagem + card ────────────────────────────────
+.tabs__panel-inner {
+  display: flex;
+  gap: 1.75rem;
+  align-items: stretch;
+  min-height: 360px;
+}
+
+.tabs__panel-img {
+  flex: 0 0 40%;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+  }
+}
+
+// ── Card ─────────────────────────────────────────────────────
+.tabs__panel-card {
+  flex: 1;
+  background: var(--clr-bg-white);
+  border-radius: 12px;
+  padding: 2.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.tabs__panel-title {
+  margin: 0 0 1.25rem;
+}
+
+// ── Lista de itens ────────────────────────────────────────────
+.tabs__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  flex: 1;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.625rem;
+    font-size: var(--fs-sm);
+    color: var(--clr-text-light);
+    line-height: 1.55;
+  }
+}
+
+.tabs__item-icon {
+  flex-shrink: 0;
+  width: 16px;
+  height: 20px;
+  margin-top: 1px;
+  // herda currentColor do <li> — taupe automaticamente
+}
+
+// ── CTA ──────────────────────────────────────────────────────
+.tabs__panel-cta {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 1.75rem;
+}

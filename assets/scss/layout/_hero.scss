@@ -1,0 +1,34 @@
+.hero.section {
+  padding-block: 0;
+  background-color: var(--clr-bg-white);
+  display: flex;
+  align-items: center;
+  padding-top: var(--header-h);
+}
+
+// Override do gap do .row para este contexto
+.hero__container {
+  --row-gap: 5rem;
+  padding-block: 5rem;
+}
+
+.hero__content {
+  max-width: 500px;
+}
+
+.hero__title {
+  margin-bottom: var(--margin-l);
+
+  em {
+    font-style: italic;
+  }
+}
+
+.hero__media {
+  display: flex;
+  justify-content: center;
+
+  .phone-wrap {
+    width: 340px;
+  }
+}

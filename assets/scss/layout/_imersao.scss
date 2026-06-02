@@ -1,0 +1,49 @@
+// .imersao__container usa .container--narrow no HTML (max 680px centrado)
+.imersao.section {
+  background-color: var(--clr-bg-offwhite);
+}
+
+.imersao__container {
+  text-align: center;
+  width: 50%    
+}
+
+.imersao__intro {
+  font-size: var(--text-sm-size);
+  color: var(--clr-text-light);
+  line-height: var(--text-sm-lh);
+  margin-bottom: var(--margin-l);
+}
+
+.imersao__title {
+  margin-bottom: var(--margin-l);
+
+  em {
+    font-style: italic;
+  }
+}
+
+.imersao__subtitle {
+  font-size: var(--fs-sm);
+  color: var(--clr-text-light);
+  margin-bottom: var(--margin-m);
+  line-height: var(--text-sm-lh);
+}
+
+.imersao__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  margin-bottom: var(--margin-l);
+
+  li {
+    font-size: var(--fs-sm);
+    color: var(--clr-text);
+  }
+}
+
+.imersao__closing {
+  font-size: var(--text-sm-size);
+  color: var(--clr-text-light);
+  line-height: var(--text-sm-lh);
+}

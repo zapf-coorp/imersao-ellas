@@ -1,0 +1,64 @@
+@media (max-width: 809px) {
+  :root {
+    --container-pad: 1.25rem;
+  }
+
+  .container {
+    width: var(--container-w-mobile);
+    min-width: var(--container-w-mobile); /* impede encolher abaixo de 400px em telas menores */
+    max-width: var(--container-w-mobile);
+  }
+
+  // ── Hero ─────────────────────────────────────────────────
+  .hero__container {
+    --row-gap: 2rem;
+    text-align: center;
+    padding-block: 2.5rem;
+  }
+
+  .hero__content {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .hero__media {
+    flex: 0 0 100%;
+    .phone-wrap {
+      width: 1fr;
+    }
+  }
+
+  .btn--large {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .tabs__panel-card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .tabs__nav {
+    flex-direction: column;
+    border-radius: 10px;
+    gap: 3px;
+  }
+
+  .tabs__tab {
+    justify-content: flex-start;
+    border-radius: 7px;
+  }
+
+  .tabs__panel-inner {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .tabs__panel-img {
+    flex: 0 0 auto;
+    height: 220px;
+  }
+
+  .imersao__tabs-wrapper {
+    margin-top: var(--margin-l);
+  }
+}

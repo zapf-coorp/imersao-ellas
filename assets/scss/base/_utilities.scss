@@ -1,0 +1,31 @@
+// Nota: .container, .container--narrow e .container--full estão em base/_grid.scss
+
+.section {
+  padding-block: var(--section-gap);
+}
+
+.section--gray {
+  background-color: var(--clr-bg-gray);
+}
+
+.section-label-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.75rem;
+}
+
+.section-label {
+  font-family: var(--ff-body);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-gold);
+      border: 2px solid var(--clr-gold);
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+.text--gold {
+  color: var(--clr-gold);
+}

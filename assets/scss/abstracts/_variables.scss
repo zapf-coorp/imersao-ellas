@@ -1,0 +1,72 @@
+:root {
+  /* Colors — Imersão ELLAS brand palette */
+  --clr-gold:        #B8862B;
+  --clr-gold-light:  #D4AF37;
+  --clr-gold-dark:   #9A6E1F;
+  --clr-text:        #262626;
+  --clr-text-light:  #9C8B7A;
+  --clr-bg:          #F7F2EB;
+  --clr-bg-white:    #FFFFFF;
+  --clr-bg-offwhite: #E4E4E4;
+  --clr-bg-gray:     #F7F2EB;
+  --clr-rose:        #D8A694;
+  --clr-taupe:       #9C8B7A;
+  --clr-brown:       #4A3A2F;
+  --clr-border:      #E4D9CC;
+
+  /* Typography */
+  --ff-display: 'Playfair Display', Georgia, serif;
+  --ff-body: 'Poppins', system-ui, -apple-system, sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.5rem;
+
+  /* Headings */
+  --h1-ff: var(--ff-display);
+  --h1-size: clamp(1.8rem, 2.5vw, 2.5rem);
+  --h1-weight: 400;
+  --h1-lh: 1.38;
+
+  --h2-ff: var(--ff-display);
+  --h2-size: clamp(1.375rem, 2.25vw, 2.25rem);
+  --h2-weight: 500;
+  --h2-lh: 1.42;
+
+  --h3-ff: var(--ff-display);
+  --h3-size: clamp(1.25rem, 2vw, 1.625rem);
+  --h3-weight: 500;
+  --h3-lh: 1.35;
+
+  /* Body text */
+  --text-md-size:   var(--fs-base);
+  --text-md-weight: 400;
+  --text-md-lh:     1.65;
+
+  --text-sm-size:   var(--fs-sm);
+  --text-sm-weight: 400;
+  --text-sm-lh:     1.75;
+
+  /* Margins */
+  --margin-xs: 0.5rem;
+  --margin-s:  1rem;
+  --margin-m:  1.5rem;
+  --margin-l:  2.5rem;
+  --margin-xl: 4rem;
+
+  /* Spacing */
+  --container-w-desktop: 1024px;
+  --container-w-tablet:  764px;
+  --container-w-mobile:  400px;
+  --container-pad: 1.5rem;
+  --section-gap: 5rem;
+
+  /* UI */
+  --header-h: 72px;
+  --radius: 4px;
+  --transition: 0.25s ease;
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+}

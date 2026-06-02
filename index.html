@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Imersão ELLAS — Dois encontros presenciais para mulheres que vivem no automático e sentem que se desconectaram de si." />
+    <title>Imersão ELLAS</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- ==============================
+       SVG SPRITE — ícones reutilizáveis
+  ============================== -->
+    <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" style="display:none">
+        <defs>
+            <!-- Lótus / item de lista -->
+            <symbol id="icon-lotus" viewBox="0 0 16 20" fill="none">
+                <path d="M8 19v-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M8 12C7 10 5.5 7.5 5.5 5.5 5.5 3.5 6.5 2.5 8 2.5S10.5 3.5 10.5 5.5C10.5 7.5 9 10 8 12Z"
+                    fill="currentColor" />
+                <path d="M8 14C6.5 12 4 10.5 3 8.5 2.2 7 2.5 5.5 3.5 5 4.5 4.5 6.2 5.3 7 7.5 7.8 9.5 8 14 8 14Z"
+                    fill="currentColor" fill-opacity=".55" />
+                <path d="M8 14C9.5 12 12 10.5 13 8.5 13.8 7 13.5 5.5 12.5 5 11.5 4.5 9.8 5.3 9 7.5 8.2 9.5 8 14 8 14Z"
+                    fill="currentColor" fill-opacity=".55" />
+            </symbol>
+            <!-- Coração — tab "Como estou?" e "Com ELLAS?" -->
+            <symbol id="icon-heart" viewBox="0 0 15 14" fill="none">
+                <path
+                    d="M7.5 12C7.5 12 1.5 8.5 1.5 4.5C1.5 2.8 2.8 1.5 4.25 1.5C5.35 1.5 6.5 2.2 7.5 3.5C8.5 2.2 9.65 1.5 10.75 1.5C12.2 1.5 13.5 2.8 13.5 4.5C13.5 8.5 7.5 12 7.5 12Z"
+                    stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+            </symbol>
+            <!-- Bolsa médica — tab "Preciso disso?" -->
+            <symbol id="icon-bag" viewBox="0 0 15 15" fill="none">
+                <rect x="1.5" y="4.5" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.3" />
+                <path d="M5.5 4.5V3.5C5.5 2.7 6 2 7.5 2S9.5 2.7 9.5 3.5V4.5" stroke="currentColor" stroke-width="1.3"
+                    stroke-linecap="round" />
+                <path d="M7.5 7V10.5M5.75 8.75H9.25" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- ==============================
+       HEADER
+  ============================== -->
+    <header class="header" id="home">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo" aria-label="Imersão ELLAS — início">
+                <span class="nav__logo-badge" aria-hidden="true">
+                    <img src="assets/img/ELLAS_LOGO.jpeg" alt="" class="nav__logo-mark" loading="lazy" width="36"
+                        height="36" />
+                </span>
+                Imersão ELLAS
+            </a>
+
+            <ul class="nav__list" id="nav-list" role="list">
+                <li><a href="#" class="nav__link">Home</a></li>
+                <li><a href="#imersao" class="nav__link">A Imersão</a></li>
+                <li><a href="#sobre-nos" class="nav__link">Sobre nós</a></li>
+                <li><a href="#evento" class="nav__link">O Evento</a></li>
+            </ul>
+
+            <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="nav-list">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ==============================
+         HERO
+    ============================== -->
+        <section class="hero section" id="hero">
+            <div class="container row row--v-center hero__container">
+
+                <div class="col hero__content" data-aos="fade-up" data-aos-duration="900">
+                    <h1 class="hero__title">
+                        Entre tantos papéis que você exerce no dia a dia…
+                        <em class="text--gold">você foi se deixando para depois,</em>
+                        e se esquecendo de quem você é, do seu propósito, sonhos…?
+                    </h1>
+                    <div class="action-btn" zoom-in-up data-aos-duration="900" data-aos-delay="100">
+                        <a href="https://chat.whatsapp.com/KuLCh1IWrbn6loVlfPXZ9W?s=cl&p=a&mlu=0&amv=3"
+                        class="btn btn--primary" target="_blank" rel="noopener noreferrer">Faça sua inscrição</a>
+                    </div>
+                    
+                </div>
+
+                <div class="col hero__media" data-aos="fade-left" data-aos-duration="900" data-aos-delay="150">
+                    <div class="phone-wrap">
+                        <div class="phone-mockup">
+                            <iframe src="https://www.youtube.com/embed/iu7ZSeeDqcc"
+                                title="Vídeo de apresentação Imersão ELLAS" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==============================
+         A IMERSÃO
+    ============================== -->
+        <section class="imersao section section--gray" id="imersao">
+            <div class="container d-flex flex--column flex--center imersao__intro-wrapper">
+                <div class="section-label-wrapper">
+                    <span class="section-label">• A Imersão</span>
+                </div>
+
+                <div class="imersao__container" data-aos="fade-up" data-aos-duration="900">
+
+                    <p class="imersao__intro">
+                    A imersão ELLAS é um convite para reencontrar sua essência, fortalecer
+                    sua autoestima e voltar a ocupar o seu lugar na sua própria vida.
+                </p>
+
+                <h2 class="imersao__title">
+                    Dois encontros presenciais
+                    <em class="text--gold">para mulheres que vivem no automático,</em>
+                    e sentem que se desconectaram de si.
+                </h2>
+
+                <p class="imersao__subtitle">
+                    Uma experiência presencial profunda<br />
+                    e acolhedora para você que deseja:
+                </p>
+
+                <ul class="imersao__list" role="list">
+                    <li><strong>compreender seus padrões emocionais;</strong></li>
+                    <li><strong>reencontrar sua identidade;</strong></li>
+                    <li><strong>voltar a se incluir na própria vida.</strong></li>
+                </ul>
+
+                <p class="imersao__closing">
+                    Ao longo dos encontros você terá experiências,<br />
+                    reflexões e vivências cuidadosamente conduzidas.
+                </p>
+
+                </div>
+            </div>
+
+            <!-- ── Tabs ─────────────────────────────────────────── -->
+            <div class="container imersao__tabs-wrapper" data-aos="zoom-in-up" data-aos-duration="900"
+                data-aos-delay="200">
+                <div class="tabs">
+
+                    <div class="tabs__nav" role="tablist" aria-label="Jornada ELLAS">
+
+                        <button class="tabs__tab" id="tab-btn-1" role="tab" aria-selected="true"
+                            aria-controls="tab-panel-1">
+                            <svg width="15" height="14" aria-hidden="true" focusable="false">
+                                <use href="#icon-heart" />
+                            </svg>
+                            Como estou?
+                        </button>
+
+                        <button class="tabs__tab" id="tab-btn-2" role="tab" aria-selected="false"
+                            aria-controls="tab-panel-2">
+                            <svg width="15" height="15" aria-hidden="true" focusable="false">
+                                <use href="#icon-bag" />
+                            </svg>
+                            Preciso disso?
+                        </button>
+
+                        <button class="tabs__tab" id="tab-btn-3" role="tab" aria-selected="false"
+                            aria-controls="tab-panel-3">
+                            <svg width="15" height="14" aria-hidden="true" focusable="false">
+                                <use href="#icon-heart" />
+                            </svg>
+                            Com ELLAS?
+                        </button>
+
+                    </div><!-- /.tabs__nav -->
+
+                    <div class="tabs__panels">
+
+                        <!-- PANEL 1 — Como estou? -->
+                        <div class="tabs__panel" id="tab-panel-1" role="tabpanel" aria-labelledby="tab-btn-1"
+                            aria-hidden="false">
+                            <div class="tabs__panel-inner">
+                                <div class="tabs__panel-img">
+                                    <!-- Substitua pelo caminho da sua imagem -->
+                                    <img src="assets/img/tab-como-estou.jpeg"
+                                        alt="Mulheres em diferentes papéis do cotidiano" loading="lazy" />
+                                </div>
+                                <div class="tabs__panel-card">
+                                    <h3 class="tabs__panel-title">Talvez você se sinta assim...</h3>
+                                    <ul class="tabs__list" role="list">
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Vive cansada mesmo quando descansa
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Resolve tudo de todos
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Não consegue parar
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Sente culpa quando pensa em si
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Sente que se perdeu em tantos papéis
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Não sabe mais o que gosta
+                                        </li>
+                                    </ul>
+                                    <a href="#evento" class="btn btn--primary tabs__panel-cta">Quero saber mais</a>
+                                </div>
+                            </div>
+                        </div><!-- /#tab-panel-1 -->
+
+                        <!-- PANEL 2 — Preciso disso? -->
+                        <div class="tabs__panel" id="tab-panel-2" role="tabpanel" aria-labelledby="tab-btn-2"
+                            aria-hidden="true">
+                            <div class="tabs__panel-inner">
+                                <div class="tabs__panel-img">
+                                    <!-- Substitua pelo caminho da sua imagem -->
+                                    <img src="assets/img/tab-preciso-disso.jpeg"
+                                        alt="Mulher em momento de reflexão junto à janela" loading="lazy" />
+                                </div>
+                                <div class="tabs__panel-card">
+                                    <h3 class="tabs__panel-title">Como seria voltar a olhar para si mesma?</h3>
+                                    <ul class="tabs__list" role="list">
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Entender por que você vive no automático
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Aprender a reconhecer sinais de esgotamento emocional
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Redescobrir sua identidade além dos papéis do dia a dia
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Sentir acolhimento sem julgamento
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Criar limites emocionais saudáveis
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Voltar a ouvir suas próprias necessidades
+                                        </li>
+                                    </ul>
+                                    <a href="#evento" class="btn btn--primary tabs__panel-cta">Quero saber mais</a>
+                                </div>
+                            </div>
+                        </div><!-- /#tab-panel-2 -->
+
+                        <!-- PANEL 3 — Com ELLAS? -->
+                        <div class="tabs__panel" id="tab-panel-3" role="tabpanel" aria-labelledby="tab-btn-3"
+                            aria-hidden="true">
+                            <div class="tabs__panel-inner">
+                                <div class="tabs__panel-img">
+                                    <!-- Substitua pelo caminho da sua imagem -->
+                                    <img src="assets/img/tab-com-ellas.jpeg" alt="Duas mulheres em conversa acolhedora"
+                                        loading="lazy" />
+                                </div>
+                                <div class="tabs__panel-card">
+                                    <h3 class="tabs__panel-title">O que você irá viver na Imersão Ellas</h3>
+                                    <ul class="tabs__list" role="list">
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Vivências terapêuticas guiadas
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Reflexões profundas sobre identidade feminina
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Dinâmicas emocionais acolhedoras
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Ambiente seguro e intimista
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Momentos de conexão entre mulheres
+                                        </li>
+                                        <li>
+                                            <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
+                                                <use href="#icon-lotus" />
+                                            </svg>
+                                            Ferramentas práticas para continuar após a imersão
+                                        </li>
+                                    </ul>
+                                    <a href="https://chat.whatsapp.com/KuLCh1IWrbn6loVlfPXZ9W?s=cl&p=a&mlu=0&amv=3" class="btn btn--primary tabs__panel-cta" target="_blank" rel="noopener noreferrer">Quero saber mais</a>
+                                </div>
+                            </div>
+                        </div><!-- /#tab-panel-3 -->
+
+                    </div><!-- /.tabs__panels -->
+
+                </div><!-- /.tabs -->
+            </div><!-- /.imersao__tabs-wrapper -->
+
+        </section>
+
+        <!-- ==============================
+         SOBRE NÓS
+        ============================== -->
+        <section class="sobre-nos section" id="sobre-nos" data-aos="fade-up" data-aos-duration="900">
+            <div class="container">
+
+                <div class="section-label-wrapper">
+                    <span class="section-label">• Sobre nós</span>
+                </div>
+
+                <div class="row row--v-bottom sobre-nos__grid">
+
+                    <figure class="col sobre-nos__person" data-aos="zoom-in" data-aos-duration="850"
+                        data-aos-delay="120">
+                        <img src="assets/img/Vah.jpeg" alt="Vanessa Zapf" class="sobre-nos__photo" loading="lazy"
+                            width="260" height="347" />
+                        <figcaption class="sobre-nos__name">Vanessa Zapf</figcaption>
+                    </figure>
+
+                    <div class="sobre-nos__video" data-aos="zoom-in" data-aos-duration="850" data-aos-delay="220">
+                        <div class="phone-wrap">
+                            <div class="phone-mockup">
+                                <iframe src="https://www.youtube.com/embed/iu7ZSeeDqcc" title="Vídeo Sobre Nós"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+
+                    <figure class="col sobre-nos__person" data-aos="zoom-in" data-aos-duration="850"
+                        data-aos-delay="320">
+                        <img src="assets/img/Bia.jpeg" alt="Bianca Ferreira" class="sobre-nos__photo" loading="lazy"
+                            width="260" height="347" />
+                        <figcaption class="sobre-nos__name">Bianca Ferreira</figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================
+         SOBRE O EVENTO / PREÇO
+    ============================== -->
+        <section class="evento section section--gray" id="evento" data-aos="fade-up" data-aos-duration="900">
+            <div class="container evento__container">
+
+                <div class="section-label-wrapper">
+                    <span class="section-label">• Sobre o evento</span>
+                </div>
+
+                <div class="evento__pricing" data-aos="fade-up" data-aos-duration="900">
+                    <p class="evento__price-original">De <s>R$250,00</s></p>
+                    <p class="evento__price-label">por apenas:</p>
+                    <p class="evento__price-main">Por R$198,00</p>
+                    
+                    <a href="https://chat.whatsapp.com/KuLCh1IWrbn6loVlfPXZ9W?s=cl&p=a&mlu=0&amv=3" 
+                        class="btn btn--primary btn--large" target="_blank" rel="noopener noreferrer">GARANTA SUA VAGA</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==============================
+       FOOTER
+  ============================== -->
+    <footer class="footer">
+        <div class="container footer__container">
+
+            <a href="#" class="footer__logo" aria-label="Imersão ELLAS — voltar ao topo">
+                <svg class="nav__logo-icon" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M9 1L11 7H17L12 11L14 17L9 13L4 17L6 11L1 7H7L9 1Z" fill="#C4922A" />
+                </svg>
+                Imersão ELLAS
+            </a>
+
+            <nav class="footer__nav" aria-label="Menu rodapé">
+                <a href="#home" class="footer__link">Home</a>
+                <a href="#imersao" class="footer__link">A Imersão</a>
+                <a href="#sobre-nos" class="footer__link">Sobre nós</a>
+            </nav>
+
+            <p class="footer__copy">
+                Desenvolvido por <strong>Zapfcorp</strong> &copy; 2026. Todos os direitos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+
+</html>
