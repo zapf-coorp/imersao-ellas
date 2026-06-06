@@ -9,6 +9,12 @@
     max-width: var(--container-w-tablet);
   }
 
+  nav.container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
   // ── Grid: colapsar colunas para largura total ─────────────
   .col-2,
   .col-3,
@@ -38,17 +44,17 @@
     order: -1;
 
     .phone-mockup {
-      max-width: 200px;
-      width: 200px;
-      padding-top: calc(200px * 1.7778);
+      max-width: 268px;
+      width: 268px;
+      height: 480px; 
+      padding-top: calc(268px * 1.7778);
     }
   }
 
-  // ── Footer ───────────────────────────────────────────────
-  .footer__nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: var(--margin-s) var(--margin-m);
+  // ── Imersão ──────────────────────────────────────────────
+  
+  .imersao__container {
+    width: 75%;
   }
 
   // ── Tabs ─────────────────────────────────────────────────
@@ -75,5 +81,20 @@
 
   .imersao__tabs-wrapper {
     margin-top: var(--margin-l);
+  }
+
+  // ── Footer ───────────────────────────────────────────────
+  .footer__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--margin-s) var(--margin-m);
+
+    footer {
+      .container {
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%;
+      }
+    }
   }
 }

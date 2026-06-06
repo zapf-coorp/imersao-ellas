@@ -153,6 +153,16 @@
 
     &.is-open {
       display: flex;
+      width: 100vw;
+      height: 100vh;
+      background-color: var(--clr-bg-offwhite-alpha);
+
+      li {
+        background-color: var(--clr-bg-white);
+        width: 100%;
+        text-align: center;
+        margin: var(--margin-xs2) var(--margin-xs);
+      }
     }
   }
 

@@ -8,6 +8,7 @@
   --clr-bg:          #F7F2EB;
   --clr-bg-white:    #FFFFFF;
   --clr-bg-offwhite: #E4E4E4;
+  --clr-bg-offwhite-alpha: #e4e4e4de;
   --clr-bg-gray:     #F7F2EB;
   --clr-rose:        #D8A694;
   --clr-taupe:       #9C8B7A;
@@ -18,11 +19,11 @@
   --ff-display: 'Playfair Display', Georgia, serif;
   --ff-body: 'Poppins', system-ui, -apple-system, sans-serif;
 
-  --fs-xs: 0.75rem;
-  --fs-sm: 0.875rem;
-  --fs-base: 1rem;
-  --fs-lg: 1.125rem;
-  --fs-xl: 1.25rem;
+  --fs-xs: 0.875rem;
+  --fs-sm: 1rem;
+  --fs-base: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.325rem;
   --fs-2xl: 1.5rem;
 
   /* Headings */
@@ -51,6 +52,7 @@
   --text-sm-lh:     1.75;
 
   /* Margins */
+  --margin-xs2: 0.25rem;
   --margin-xs: 0.5rem;
   --margin-s:  1rem;
   --margin-m:  1.5rem;

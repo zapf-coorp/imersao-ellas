@@ -29,3 +29,28 @@
 .text--gold {
   color: var(--clr-gold);
 }
+
+.d-flex {
+  display: flex;
+}
+
+.flex--column {
+  flex-direction: column;
+}
+
+.flex--center {
+  justify-content: center;
+  align-items: center;
+}
+
+figure {
+  figcaption {
+    position: absolute;
+    top: auto;
+    bottom: 4%;
+    right: 8%;
+    left: auto;
+    color: var(--clr-text-light);
+    text-shadow: 0.025rem 0.025rem 0.025rem rgba(0, 0, 0, 0.5);
+  }
+}

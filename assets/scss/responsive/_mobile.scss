@@ -9,6 +9,12 @@
     max-width: var(--container-w-mobile);
   }
 
+  nav.container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
   // ── Hero ─────────────────────────────────────────────────
   .hero__container {
     --row-gap: 2rem;
@@ -33,6 +39,14 @@
     max-width: 320px;
   }
 
+  // ── Imersão ──────────────────────────────────────────────
+  
+  .imersao__container {
+    width: 100%;
+  }
+
+
+  // ── Tabs ─────────────────────────────────────────────────
   .tabs__panel-card {
     padding: 1.5rem 1.25rem;
   }
@@ -60,5 +74,53 @@
 
   .imersao__tabs-wrapper {
     margin-top: var(--margin-l);
+  }
+
+
+  // ── Sobre nós ────────────────────────────────────────────
+  .sobre-nos__video {
+    flex: 0 0 100%;
+    order: -1;
+
+    .phone-mockup {
+      max-width: 290px;
+      width: 290px;
+      height: 520px; 
+      padding-top: calc(290px * 1.7778);
+    }
+  }
+
+  footer {
+    .container {
+      width: 100%;
+      min-width: 100%;
+      max-width: 100%;
+    }
+
+    .footer__nav {
+      gap: 1rem;
+    }
+  }
+  
+}
+
+/* Escala proporcional da página quando a viewport for menor que 400px */
+@media (max-width: 399.98px) {
+  :root {
+    --page-base-w: 400px;
+  }
+
+  html, body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    width: var(--page-base-w);
+    transform-origin: 0 0;
+    --s: calc(100vw / var(--page-base-w));
+    transform: scale(var(--s));
+    /* Ajuste da altura vista para evitar barra de rolagem causada pelo scale */
+    height: calc(100vh / var(--s));
   }
 }

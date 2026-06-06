@@ -9,6 +9,7 @@
   --clr-bg: #F7F2EB;
   --clr-bg-white: #FFFFFF;
   --clr-bg-offwhite: #E4E4E4;
+  --clr-bg-offwhite-alpha: #e4e4e4de;
   --clr-bg-gray: #F7F2EB;
   --clr-rose: #D8A694;
   --clr-taupe: #9C8B7A;
@@ -17,11 +18,11 @@
   /* Typography */
   --ff-display: 'Playfair Display', Georgia, serif;
   --ff-body: 'Poppins', system-ui, -apple-system, sans-serif;
-  --fs-xs: 0.75rem;
-  --fs-sm: 0.875rem;
-  --fs-base: 1rem;
-  --fs-lg: 1.125rem;
-  --fs-xl: 1.25rem;
+  --fs-xs: 0.875rem;
+  --fs-sm: 1rem;
+  --fs-base: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.325rem;
   --fs-2xl: 1.5rem;
   /* Headings */
   --h1-ff: var(--ff-display);
@@ -44,6 +45,7 @@
   --text-sm-weight: 400;
   --text-sm-lh: 1.75;
   /* Margins */
+  --margin-xs2: 0.25rem;
   --margin-xs: 0.5rem;
   --margin-s: 1rem;
   --margin-m: 1.5rem;
@@ -226,6 +228,29 @@ small {
   color: var(--clr-gold);
 }
 
+.d-flex {
+  display: flex;
+}
+
+.flex--column {
+  flex-direction: column;
+}
+
+.flex--center {
+  justify-content: center;
+  align-items: center;
+}
+
+figure figcaption {
+  position: absolute;
+  top: auto;
+  bottom: 4%;
+  right: 8%;
+  left: auto;
+  color: var(--clr-text-light);
+  text-shadow: 0.025rem 0.025rem 0.025rem rgba(0, 0, 0, 0.5);
+}
+
 .btn {
   display: inline-block;
   padding: 0.875rem 2rem;
@@ -247,7 +272,7 @@ small {
 
 .btn--primary:hover,
 .btn--primary:focus-visible {
-  border: 4px solid var(--clr-gold-light);
+  border: 4px solid var(--clr-gold-dark);
   transform: scale(0.99);
   outline: none;
 }
@@ -533,6 +558,15 @@ small {
   }
   .nav__list.is-open {
     display: flex;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--clr-bg-offwhite-alpha);
+  }
+  .nav__list.is-open li {
+    background-color: var(--clr-bg-white);
+    width: 100%;
+    text-align: center;
+    margin: var(--margin-xs2) var(--margin-xs);
   }
   .nav__link {
     display: block;
@@ -653,12 +687,13 @@ small {
 }
 
 .sobre-nos__video {
-  flex: 0 0 200px;
   display: flex;
   justify-content: center;
 }
 .sobre-nos__video .phone-wrap {
-  width: 200px;
+  display: flex;
+  justify-content: center;
+  width: 304px;
 }
 
 .evento.section {
@@ -756,6 +791,11 @@ small {
     min-width: var(--container-w-tablet);
     max-width: var(--container-w-tablet);
   }
+  nav.container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
   .col-2,
   .col-3,
   .col-4 {
@@ -778,14 +818,13 @@ small {
     order: -1;
   }
   .sobre-nos__video .phone-mockup {
-    max-width: 200px;
-    width: 200px;
-    padding-top: 355.56px;
+    max-width: 268px;
+    width: 268px;
+    height: 480px;
+    padding-top: 476.4504px;
   }
-  .footer__nav {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: var(--margin-s) var(--margin-m);
+  .imersao__container {
+    width: 75%;
   }
   .tabs__nav {
     flex-direction: column;
@@ -807,6 +846,16 @@ small {
   .imersao__tabs-wrapper {
     margin-top: var(--margin-l);
   }
+  .footer__nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--margin-s) var(--margin-m);
+  }
+  .footer__nav footer .container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
 }
 @media (max-width: 809px) {
   :root {
@@ -816,6 +865,11 @@ small {
     width: var(--container-w-mobile);
     min-width: var(--container-w-mobile); /* impede encolher abaixo de 400px em telas menores */
     max-width: var(--container-w-mobile);
+  }
+  nav.container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
   }
   .hero__container {
     --row-gap: 2rem;
@@ -835,6 +889,9 @@ small {
   .btn--large {
     width: 100%;
     max-width: 320px;
+  }
+  .imersao__container {
+    width: 100%;
   }
   .tabs__panel-card {
     padding: 1.5rem 1.25rem;
@@ -858,5 +915,41 @@ small {
   }
   .imersao__tabs-wrapper {
     margin-top: var(--margin-l);
+  }
+  .sobre-nos__video {
+    flex: 0 0 100%;
+    order: -1;
+  }
+  .sobre-nos__video .phone-mockup {
+    max-width: 290px;
+    width: 290px;
+    height: 520px;
+    padding-top: 515.562px;
+  }
+  footer .container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+  footer .footer__nav {
+    gap: 1rem;
+  }
+}
+/* Escala proporcional da página quando a viewport for menor que 400px */
+@media (max-width: 399.98px) {
+  :root {
+    --page-base-w: 400px;
+  }
+  html, body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+  body {
+    width: var(--page-base-w);
+    transform-origin: 0 0;
+    --s: calc(100vw / var(--page-base-w));
+    transform: scale(var(--s));
+    /* Ajuste da altura vista para evitar barra de rolagem causada pelo scale */
+    height: calc(100vh / var(--s));
   }
 }
