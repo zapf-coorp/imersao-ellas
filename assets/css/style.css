@@ -24,6 +24,7 @@
   --fs-lg: 1.25rem;
   --fs-xl: 1.325rem;
   --fs-2xl: 1.5rem;
+  --fs-price: 3.5rem;
   /* Headings */
   --h1-ff: var(--ff-display);
   --h1-size: clamp(1.8rem, 2.5vw, 2.5rem);
@@ -712,9 +713,24 @@ figure figcaption {
   margin-top: var(--margin-m);
 }
 
+.evento__info {
+  margin-top: var(--margin-m);
+  text-align: center;
+}
+.evento__info-item {
+  font-size: var(--fs-sm);
+  color: var(--clr-text);
+  margin: 0.125rem 0;
+}
+.evento__info-item strong {
+  color: var(--clr-text-dark);
+  font-weight: 600;
+}
+
 .evento__price-original {
-  font-size: var(--fs-base);
+  font-size: var(--fs-lg);
   color: var(--clr-text-light);
+  opacity: 0.65;
 }
 .evento__price-original s {
   text-decoration: line-through;
@@ -727,8 +743,7 @@ figure figcaption {
 }
 
 .evento__price-main {
-  font-family: var(--ff-display);
-  font-size: clamp(2.75rem, 7vw, 4.5rem);
+  font-size: var(--fs-price);
   font-weight: 500;
   color: var(--clr-gold);
   line-height: 1.1;
