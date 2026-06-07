@@ -24,9 +24,15 @@
 }
 
 .sobre-nos__name {
+  font-size: var(--fs-role);
+  color: var(--clr-text-light);
+  font-weight: 700;
+}
+
+.sobre-nos__role {
   font-size: var(--fs-sm);
   color: var(--clr-text-light);
-  font-weight: 400;
+  font-weight: 700;
 }
 
 // Coluna central do vídeo: largura fixa, não usa .col

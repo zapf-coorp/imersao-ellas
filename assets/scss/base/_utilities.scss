@@ -44,11 +44,16 @@
 }
 
 figure {
-  figcaption {
-    position: absolute;
+  .caption-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    width: 100%;
+    position: relative;
     top: auto;
-    bottom: 4%;
-    right: 8%;
+    bottom: 80px;
+    right: 16%;
     left: auto;
     color: var(--clr-text-light);
     text-shadow: 0.025rem 0.025rem 0.025rem rgba(0, 0, 0, 0.5);

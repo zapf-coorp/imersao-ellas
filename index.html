@@ -43,7 +43,15 @@
                 <path d="M8 14C9.5 12 12 10.5 13 8.5 13.8 7 13.5 5.5 12.5 5 11.5 4.5 9.8 5.3 9 7.5 8.2 9.5 8 14 8 14Z"
                     fill="currentColor" fill-opacity=".55" />
             </symbol>
-            <!-- Coração — tab "Como estou?" e "Com ELLAS?" -->
+            <symbol id="icon-dot" viewBox="0 0 8 8" fill="none">
+                <circle cx="4" cy="4" r="3" fill="currentColor" />
+            </symbol>
+            <!-- Coração partido — tab "Como estou?" -->
+            <symbol id="icon-heart-broken" viewBox="0 0 15 14" fill="none">
+                <path d="M7.5 12s-6-3.5-6-7.5C1.5 2 3 1 4.5 1 6 1 7 2 7.5 3c.5-1 1.5-2 3-2C12 1 13.5 2 13.5 4.5 13.5 8.5 7.5 12 7.5 12z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" />
+                <path d="M8 3.2l-0.6 1 0.8 0.2-1 1 0.6 0.8-0.8 0.2 1 1-0.6 1" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+            </symbol>
+            <!-- Coração — tab "Com ELLAS?" -->
             <symbol id="icon-heart" viewBox="0 0 15 14" fill="none">
                 <path
                     d="M7.5 12C7.5 12 1.5 8.5 1.5 4.5C1.5 2.8 2.8 1.5 4.25 1.5C5.35 1.5 6.5 2.2 7.5 3.5C8.5 2.2 9.65 1.5 10.75 1.5C12.2 1.5 13.5 2.8 13.5 4.5C13.5 8.5 7.5 12 7.5 12Z"
@@ -152,9 +160,21 @@
                     </p>
 
                     <ul class="imersao__list" role="list">
-                        <li><strong>compreender seus padrões emocionais;</strong></li>
-                        <li><strong>reencontrar sua identidade;</strong></li>
-                        <li><strong>voltar a se incluir na própria vida.</strong></li>
+                        <li>
+                            <svg class="tabs__item-icon item-icon-sm" aria-hidden="true" focusable="false">
+                                <use href="#icon-dot" />
+                            </svg>
+                            <strong>compreender seus padrões emocionais;</strong></li>
+                        <li>
+                            <svg class="tabs__item-icon item-icon-sm" aria-hidden="true" focusable="false">
+                                <use href="#icon-dot" />
+                            </svg>
+                            <strong>reencontrar sua identidade;</strong></li>
+                        <li>
+                            <svg class="tabs__item-icon item-icon-sm" aria-hidden="true" focusable="false">
+                                <use href="#icon-dot" />
+                            </svg>
+                            <strong>voltar a se incluir na própria vida.</strong></li>
                     </ul>
 
                     <p class="imersao__closing">
@@ -174,7 +194,7 @@
                         <button class="tabs__tab" id="tab-btn-1" role="tab" aria-selected="true"
                             aria-controls="tab-panel-1">
                             <svg width="15" height="14" aria-hidden="true" focusable="false">
-                                <use href="#icon-heart" />
+                                <use href="#icon-heart-broken" />
                             </svg>
                             Como estou?
                         </button>
@@ -317,7 +337,7 @@
                                         loading="lazy" />
                                 </div>
                                 <div class="tabs__panel-card">
-                                    <h3 class="tabs__panel-title">O que você irá viver na Imersão Ellas</h3>
+                                    <h3 class="tabs__panel-title">O que você irá viver na Imersão ELLAS</h3>
                                     <ul class="tabs__list" role="list">
                                         <li>
                                             <svg class="tabs__item-icon" aria-hidden="true" focusable="false">
@@ -385,7 +405,10 @@
                     <figure class="col sobre-nos__person">
                         <img src="assets/img/Vah.jpeg" alt="Vanessa Zapf" class="sobre-nos__photo" loading="lazy"
                             width="260" height="347" />
-                        <figcaption class="sobre-nos__name">Vanessa Zapf</figcaption>
+                            <div class="caption-wrapper">
+                                <figcaption class="sobre-nos__name">Vanessa Zapf</figcaption>
+                                <figcaption class="sobre-nos__role">Psicóloga</figcaption>
+                            </div>
                     </figure>
 
                     <div class="col sobre-nos__video">
@@ -403,7 +426,10 @@
                     <figure class="col sobre-nos__person">
                         <img src="assets/img/Bia.jpeg" alt="Bianca Ferreira" class="sobre-nos__photo" loading="lazy"
                             width="260" height="347" />
-                        <figcaption class="sobre-nos__name">Bianca Ferreira</figcaption>
+                        <div class="caption-wrapper">
+                            <figcaption class="sobre-nos__name">Bianca Ferreira</figcaption>
+                            <figcaption class="sobre-nos__role">Psicóloga</figcaption>
+                        </div>
                     </figure>
 
                 </div>
@@ -448,9 +474,6 @@
         <div class="container footer__container">
 
             <a href="#" class="footer__logo" aria-label="Imersão ELLAS — voltar ao topo">
-                <svg class="nav__logo-icon" width="16" height="16" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-                    <path d="M9 1L11 7H17L12 11L14 17L9 13L4 17L6 11L1 7H7L9 1Z" fill="#C4922A" />
-                </svg>
                 Imersão ELLAS
             </a>
 

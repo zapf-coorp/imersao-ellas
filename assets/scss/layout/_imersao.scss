@@ -37,8 +37,12 @@
   margin-bottom: var(--margin-l);
 
   li {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
     font-size: var(--fs-sm);
-    color: var(--clr-text);
   }
 }
 

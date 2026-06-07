@@ -242,11 +242,16 @@ small {
   align-items: center;
 }
 
-figure figcaption {
-  position: absolute;
+figure .caption-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  width: 100%;
+  position: relative;
   top: auto;
-  bottom: 4%;
-  right: 8%;
+  bottom: 80px;
+  right: 16%;
   left: auto;
   color: var(--clr-text-light);
   text-shadow: 0.025rem 0.025rem 0.025rem rgba(0, 0, 0, 0.5);
@@ -411,6 +416,10 @@ figure figcaption {
   height: 20px;
   margin-top: 1px;
 }
+.tabs__item-icon.item-icon-sm {
+  width: 12px;
+  height: 12px;
+}
 
 .tabs__panel-cta {
   display: block;
@@ -449,7 +458,6 @@ figure figcaption {
   font-family: var(--ff-display);
   font-size: var(--fs-2xl);
   font-weight: 400;
-  font-style: italic;
   color: var(--clr-gold);
   transition: opacity var(--transition);
 }
@@ -647,8 +655,12 @@ figure figcaption {
   margin-bottom: var(--margin-l);
 }
 .imersao__list li {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
   font-size: var(--fs-sm);
-  color: var(--clr-text);
 }
 
 .imersao__closing {
@@ -682,9 +694,15 @@ figure figcaption {
 }
 
 .sobre-nos__name {
+  font-size: var(--fs-role);
+  color: var(--clr-text-light);
+  font-weight: 700;
+}
+
+.sobre-nos__role {
   font-size: var(--fs-sm);
   color: var(--clr-text-light);
-  font-weight: 400;
+  font-weight: 700;
 }
 
 .sobre-nos__video {
@@ -770,7 +788,6 @@ figure figcaption {
   gap: var(--margin-xs);
   font-family: var(--ff-display);
   font-size: var(--fs-lg);
-  font-style: italic;
   color: var(--clr-text);
   transition: opacity var(--transition);
 }
