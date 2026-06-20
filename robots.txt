@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Substitua pelo domínio real antes de publicar:
-Sitemap: https://seudominio.com.br/sitemap.xml
+Sitemap: https://portalellas.com.br/imersao-ellas/sitemap.xml

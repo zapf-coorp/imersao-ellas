@@ -1,0 +1,60 @@
+/* Styles for parceiros section (separate layout) */
+.parceiros.section {
+  background-color: var(--clr-bg-white);
+}
+
+.parceiros {
+  background: transparent;
+
+  &__container {
+    text-align: center;
+  }
+
+  &__intro {
+    color: var(--clr-text-light);
+    margin-bottom: var(--margin-s);
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    justify-items: center;
+  }
+
+  &__item {
+    background: var(--clr-bg-white);
+    padding: 0.75rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 200px;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+
+    a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 150px;
+      height: 150px;
+      object-fit: contain;
+      background: transparent;
+      border-radius: 15px;
+      box-shadow: 0px 0px 12px -2px rgba(0, 0, 0, 0.1);
+    }
+
+    & .parceiros__name {
+      font-size: var(--fs-xs);
+      color: var(--clr-text-light);
+    }
+  }
+}

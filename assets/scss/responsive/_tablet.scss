@@ -3,18 +3,6 @@
     --section-gap: 4rem;
   }
 
-  .container {
-    width: var(--container-w-tablet);
-    min-width: var(--container-w-tablet);
-    max-width: var(--container-w-tablet);
-  }
-
-  nav.container {
-    width: 100%;
-    min-width: 100%;
-    max-width: 100%;
-  }
-
   // ── Grid: colapsar colunas para largura total ─────────────
   .col-2,
   .col-3,

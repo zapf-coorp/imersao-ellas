@@ -3,18 +3,6 @@
     --container-pad: 1.25rem;
   }
 
-  .container {
-    width: var(--container-w-mobile);
-    min-width: var(--container-w-mobile); /* impede encolher abaixo de 400px em telas menores */
-    max-width: var(--container-w-mobile);
-  }
-
-  nav.container {
-    width: 100%;
-    min-width: 100%;
-    max-width: 100%;
-  }
-
   // ── Hero ─────────────────────────────────────────────────
   .hero__container {
     --row-gap: 2rem;
@@ -101,6 +89,14 @@
       gap: 1rem;
     }
   }
+
+
+  .parceiros__item {
+    img {
+      height: 100px;
+      width: 100px;
+    }
+  }
   
 }
 
@@ -120,7 +116,5 @@
     transform-origin: 0 0;
     --s: calc(100vw / var(--page-base-w));
     transform: scale(var(--s));
-    /* Ajuste da altura vista para evitar barra de rolagem causada pelo scale */
-    height: calc(100vh / var(--s));
   }
 }

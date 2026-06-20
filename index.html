@@ -13,6 +13,31 @@
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+        (function () {
+            var BP_TABLET = 810;
+            var BP_DESKTOP = 1200;
+
+            function getViewportWidth() {
+                return Math.round(
+                    window.visualViewport ? window.visualViewport.width : window.innerWidth
+                );
+            }
+
+            function syncBreakpoint() {
+                var w = getViewportWidth();
+                var bp = w >= BP_DESKTOP ? 'desktop' : w >= BP_TABLET ? 'tablet' : 'mobile';
+                document.documentElement.setAttribute('data-bp', bp);
+            }
+
+            syncBreakpoint();
+            window.addEventListener('resize', syncBreakpoint, { passive: true });
+            window.addEventListener('pageshow', syncBreakpoint);
+            if (window.visualViewport) {
+                window.visualViewport.addEventListener('resize', syncBreakpoint, { passive: true });
+            }
+        })();
+    </script>
     <meta name="description"
         content="Imersão ELLAS — Dois encontros presenciais para mulheres que vivem no automático e sentem que se desconectaram de si." />
     <title>Imersão ELLAS</title>
@@ -81,10 +106,11 @@
             </a>
 
             <ul class="nav__list" id="nav-list" role="list">
-                <li><a href="#" class="nav__link">Home</a></li>
+                <li><a href="#home" class="nav__link">Home</a></li>
                 <li><a href="#imersao" class="nav__link">A Imersão</a></li>
                 <li><a href="#sobre-nos" class="nav__link">Sobre nós</a></li>
                 <li><a href="#evento" class="nav__link">O Evento</a></li>
+                <li><a href="#parceiros" class="nav__link">Parceiros</a></li>
             </ul>
 
             <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false"
@@ -111,7 +137,7 @@
                         e se esquecendo de quem você é, do seu propósito, sonhos…?
                     </h1>
                     <div class="action-btn">
-                        <a href="https://chat.whatsapp.com/KuLCh1IWrbn6loVlfPXZ9W?s=cl&p=a&mlu=0&amv=3"
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdJK-nAPScwIdYBFBd-Uwl7P20_k-djzhondfRrF1CCZQZ7PQ/viewform?usp=dialog"
                             class="btn btn--primary" target="_blank" rel="noopener noreferrer">Faça sua inscrição</a>
                     </div>
 
@@ -120,7 +146,7 @@
                 <div class="col hero__media">
                     <div class="phone-wrap">
                         <div class="phone-mockup">
-                            <iframe src="https://www.youtube.com/embed/ivffmODXjcU"
+                            <iframe src="https://www.youtube.com/embed/cZ9Kbni2Flo"
                                 title="Vídeo de apresentação Imersão ELLAS" frameborder="0"
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                 allowfullscreen loading="lazy">
@@ -376,7 +402,7 @@
                                             Ferramentas práticas para continuar após a imersão
                                         </li>
                                     </ul>
-                                    <a href="https://chat.whatsapp.com/KuLCh1IWrbn6loVlfPXZ9W?s=cl&p=a&mlu=0&amv=3"
+                                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdJK-nAPScwIdYBFBd-Uwl7P20_k-djzhondfRrF1CCZQZ7PQ/viewform?usp=dialog"
                                         class="btn btn--primary tabs__panel-cta" target="_blank"
                                         rel="noopener noreferrer">Quero saber mais</a>
                                 </div>
@@ -408,6 +434,7 @@
                             <div class="caption-wrapper">
                                 <figcaption class="sobre-nos__name">Vanessa Zapf</figcaption>
                                 <figcaption class="sobre-nos__role">Psicóloga</figcaption>
+                                <figcaption class="sobre-nos__role">CRP: 06/91877</figcaption>
                             </div>
                     </figure>
 
@@ -429,6 +456,7 @@
                         <div class="caption-wrapper">
                             <figcaption class="sobre-nos__name">Bianca Ferreira</figcaption>
                             <figcaption class="sobre-nos__role">Psicóloga</figcaption>
+                            <figcaption class="sobre-nos__role">CRP: 06/163929</figcaption>
                         </div>
                     </figure>
 
@@ -447,21 +475,79 @@
                 </div>
 
                 <div class="evento__info">
-                    <p class="evento__info-item"><strong>Data:</strong>11 e 25 de julho - Sábado</p>
-                    <p class="evento__info-item"><strong>Horário:</strong> das 14:30 às 17h00</p>
-                    <p class="evento__info-item"><strong>Local:</strong> Presidente Prudente - SP</p>
+                    <p class="evento__info-item"><strong> Data:&NonBreakingSpace;</strong>11 e 25 de julho - Sábados</p>
+                    <p class="evento__info-item"><strong> Horário:&NonBreakingSpace;</strong> das 14:30 às 17h00</p>
+                    <p class="evento__info-item"><strong> Local:&NonBreakingSpace;</strong> Presidente Prudente - SP</p>
                 </div>
 
                 <div class="evento__pricing">
-                    <p class="evento__price-original">De <s>R$250,00</s></p>
+                    <p class="evento__price-original">De <s>R$279,00</s></p>
                     <p class="evento__price-label">por apenas:</p>
                     <p class="evento__price-main">Por R$198,00</p>
 
-                    <a href="https://chat.whatsapp.com/KuLCh1IWrbn6loVlfPXZ9W?s=cl&p=a&mlu=0&amv=3"
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdJK-nAPScwIdYBFBd-Uwl7P20_k-djzhondfRrF1CCZQZ7PQ/viewform?usp=dialog"
                         class="btn btn--primary btn--large" target="_blank" rel="noopener noreferrer">GARANTA SUA
                         VAGA</a>
                 </div>
 
+            </div>
+        </section>
+
+        <!-- ==============================
+         PARCEIROS
+        ============================== -->
+        <section class="parceiros section" id="parceiros">
+            <div class="container parceiros__container">
+                <div class="section-label-wrapper">
+                    <span class="section-label">• Parceiros</span>
+                </div>
+
+                <p class="parceiros__intro">Apoiadores e parceiros que tornam este evento possível.</p>
+
+                <ul class="parceiros__list" role="list">
+                    <li class="parceiros__item">
+                        <a href="https://www.instagram.com/salaodanipires?igsh=MTU4MHk4ZzJ4MXF4Mg==" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/img/parc_danicoifeur.jpeg" alt="Danico Coiffeur" loading="lazy" />
+                            <span class="parceiros__name">Dani Coiffeur</span>
+                        </a>
+                    </li>
+                    <li class="parceiros__item">
+                        <a href="https://www.instagram.com/m.n.decoracao?igsh=MTl2M2FyZ20yd2JtbQ==" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/img/parc_mn_dec.jpeg" alt="m&n decorações" loading="lazy" />
+                            <span class="parceiros__name">M&N Decorações</span>
+                        </a>
+                    </li>
+                    <li class="parceiros__item">
+                        <a href="https://www.instagram.com/li.angelsoficial?igsh=ZjJib2ExcHphZWt2" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/img/parc_liangels.jpeg" alt="Li`angels" loading="lazy" />
+                            <span class="parceiros__name">Li`angels</span>
+                        </a>
+                    </li>
+                    <li class="parceiros__item">
+                        <a href="https://www.instagram.com/salaotodalindanoivaefesta?igsh=MXN3cWM5emJtZzVybw==" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/img/parc_todalinda.jpg" alt="Toda Linda" loading="lazy" />
+                            <span class="parceiros__name">Toda Linda</span>
+                        </a>
+                    </li>
+                    <li class="parceiros__item">
+                        <a href="https://www.instagram.com/piobelysemijoias?igsh=cTFieXV3aWp0YzAw" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/img/parc_piobely.jpg" alt="Pio Bely" loading="lazy" />
+                            <span class="parceiros__name">Pio Bely</span>
+                        </a>
+                    </li>
+                    <li class="parceiros__item">
+                        <a href="https://www.instagram.com/luhbianchistore?igsh=MW8yMHlubHlsbm9yaQ==" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/img/parc_lubianchi.jpg" alt="Lu Bianchi" loading="lazy" />
+                            <span class="parceiros__name">Lu Bianchi Store</span>
+                        </a>
+                    </li>
+                    <li class="parceiros__item">
+                        <a href="https://www.instagram.com/amandavieirabbeauty?igsh=MTh4b214a3FoNGFwNA==" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/img/parc_amandaveira.jpg" alt="Amanda Vieira Beauty" loading="lazy" />
+                            <span class="parceiros__name">Amanda Vieira Beauty</span>
+                        </a>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -482,6 +568,7 @@
                 <a href="#imersao" class="footer__link">A Imersão</a>
                 <a href="#sobre-nos" class="footer__link">Sobre nós</a>
                 <a href="#evento" class="footer__link">O Evento</a>
+                <a href="#parceiros" class="footer__link">Parceiros</a>
             </nav>
 
             <p class="footer__copy">

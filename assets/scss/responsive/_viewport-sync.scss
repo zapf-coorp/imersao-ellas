@@ -1,0 +1,179 @@
+// Corrige layout quando o layout viewport diverge do visual viewport
+// (preview embutido, F5 com innerWidth incorreto). data-bp é definido
+// pelo script inline em index.html via visualViewport.width.
+
+html[data-bp='mobile'] {
+  .container {
+    width: var(--container-w-mobile);
+    min-width: var(--container-w-mobile);
+    max-width: var(--container-w-mobile);
+  }
+
+  nav.container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .hero__container {
+    --row-gap: 2rem;
+    text-align: center;
+    padding-block: 2.5rem;
+  }
+
+  .hero__content,
+  .hero__media {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .nav__toggle {
+    display: flex;
+  }
+
+  .nav__list {
+    display: none;
+    position: absolute;
+    top: var(--header-h);
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    background-color: var(--clr-bg-white);
+    border-top: 1px solid var(--clr-border);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    padding: var(--margin-s) 0;
+
+    &.is-open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: var(--header-h);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100vh;
+      background-color: var(--clr-bg-offwhite-alpha);
+
+      li {
+        background-color: var(--clr-bg-white);
+        width: 100%;
+        text-align: center;
+        margin: var(--margin-xs2) var(--margin-xs);
+      }
+    }
+  }
+
+  .nav__link {
+    display: block;
+    padding: 0.875rem var(--container-pad);
+    font-size: var(--fs-base);
+
+    &::after {
+      display: none;
+    }
+  }
+}
+
+html[data-bp='tablet'] {
+  .container {
+    width: var(--container-w-tablet);
+    min-width: var(--container-w-tablet);
+    max-width: var(--container-w-tablet);
+  }
+
+  nav.container {
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .hero__container {
+    --row-gap: 3rem;
+    text-align: center;
+    padding-block: 3.5rem;
+  }
+
+  .hero__content,
+  .hero__media {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .nav__toggle {
+    display: flex;
+  }
+
+  .nav__list {
+    display: none;
+    position: absolute;
+    top: var(--header-h);
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    background-color: var(--clr-bg-white);
+    border-top: 1px solid var(--clr-border);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    padding: var(--margin-s) 0;
+
+    &.is-open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: var(--header-h);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100vh;
+      background-color: var(--clr-bg-offwhite-alpha);
+
+      li {
+        background-color: var(--clr-bg-white);
+        width: 100%;
+        text-align: center;
+        margin: var(--margin-xs2) var(--margin-xs);
+      }
+    }
+  }
+
+  .nav__link {
+    display: block;
+    padding: 0.875rem var(--container-pad);
+    font-size: var(--fs-base);
+
+    &::after {
+      display: none;
+    }
+  }
+}
+
+html[data-bp='desktop'] {
+  .nav__toggle {
+    display: none;
+  }
+
+  .nav__list {
+    display: flex;
+    position: static;
+    width: auto;
+    flex-direction: row;
+    gap: var(--margin-l);
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .nav__link {
+    display: inline;
+    padding: 0;
+    font-size: var(--fs-sm);
+
+    &::after {
+      display: block;
+    }
+  }
+}

@@ -17,10 +17,6 @@ export function initMobileMenu() {
     navToggle.setAttribute('aria-expanded', String(isOpen));
   });
 
-  navList.querySelectorAll('.nav__link').forEach(function (link) {
-    link.addEventListener('click', closeMenu);
-  });
-
   document.addEventListener('click', function (event) {
     if (!header.contains(event.target)) {
       closeMenu();

@@ -17,14 +17,14 @@
 .sobre-nos__photo {
   width: 100%;
   max-width: 260px;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 3 / 5;
   object-fit: cover;
   border-radius: 8px;
   background-color: var(--clr-bg-gray);
 }
 
 .sobre-nos__name {
-  font-size: var(--fs-role);
+  font-size: var(--fs-sm);
   color: var(--clr-text-light);
   font-weight: 700;
 }

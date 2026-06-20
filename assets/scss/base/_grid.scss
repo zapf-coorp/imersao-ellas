@@ -1,5 +1,5 @@
 // ============================================================
-// GRID SYSTEM — flex-based, responsive
+// GRID SYSTEM — flex-based, responsive (mobile-first)
 // Usage:
 //   .container              → max 1100px, centrado, padding lateral
 //   .container--narrow      → max 680px  (seções de texto centrado)
@@ -16,13 +16,41 @@
 //   .col-4                  → 4 colunas iguais em um .row
 // ============================================================
 
-// ── Containers ───────────────────────────────────────────────
+// ── Containers (mobile-first) ────────────────────────────────
 .container {
-  width: var(--container-w-desktop);
-  min-width: var(--container-w-desktop);
-  max-width: var(--container-w-desktop);
+  width: var(--container-w-mobile);
+  min-width: var(--container-w-mobile);
+  max-width: var(--container-w-mobile);
   margin-inline: auto;
   padding-inline: var(--container-pad);
+}
+
+nav.container {
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 810px) {
+  .container {
+    width: var(--container-w-tablet);
+    min-width: var(--container-w-tablet);
+    max-width: var(--container-w-tablet);
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    width: var(--container-w-desktop);
+    min-width: var(--container-w-desktop);
+    max-width: var(--container-w-desktop);
+  }
+
+  nav.container {
+    width: var(--container-w-desktop);
+    min-width: var(--container-w-desktop);
+    max-width: var(--container-w-desktop);
+  }
 }
 
 .container--narrow {
