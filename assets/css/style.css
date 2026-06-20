@@ -814,14 +814,16 @@ figure .caption-wrapper {
   margin-bottom: var(--margin-s);
 }
 .parceiros__list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  gap: 2rem;
+  display: flex;
+  gap: 1rem;
   list-style: none;
   padding: 0;
   margin: 0;
-  align-items: center;
   justify-items: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: center;
+  align-content: flex-start;
 }
 .parceiros__item {
   background: var(--clr-bg-white);
@@ -829,7 +831,6 @@ figure .caption-wrapper {
   border-radius: 8px;
   width: 100%;
   max-width: 200px;
-  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.03);
 }
 .parceiros__item a {
   display: flex;
